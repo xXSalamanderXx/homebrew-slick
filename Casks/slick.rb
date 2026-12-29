@@ -1,6 +1,6 @@
 cask "slick" do
-  version "0.1.8"
-  sha256 "9eb974b9162dd3482ace4dbd239021dac340fb3f51bf949ab11ca1d559d402c7"
+  version "0.1.9"
+  sha256 "8cd111dc862724ca90c58e19ebf6de82a22a4aeb0e0e8c193234b4da71704651"
 
   url "https://rictech.org/slick/release/Slick.dmg?v=#{version}"
   name "Slick"
