@@ -2,7 +2,8 @@ cask "slick" do
   version "0.3.31"
   sha256 "425a51c6622fcb23e0f760cf6ea19ff60cc707864e4e7ba7b7b0a714046c9676"
 
-  url "https://rictech.org/slick/release/Slick.dmg?v=#{version}"
+  url "https://github.com/xXSalamanderXx/homebrew-slick/releases/download/v#{version}/Slick.dmg",
+      verified: "github.com/xXSalamanderXx/homebrew-slick/"
   name "Slick"
   desc "Two-pane file manager"
   homepage "https://rictech.org/slick/"
