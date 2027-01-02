@@ -1,6 +1,6 @@
 cask "slick" do
-  version "0.3.58"
-  sha256 "407acbd8691e0bf52d418e363754938ec678313ef14553a917850ad78ce736b2"
+  version "0.3.59"
+  sha256 "24f51d6f5410eb6fe037239c18cfa9cf6cb4533d1fbb6356dc575d0cbd74d297"
 
   url "https://github.com/xXSalamanderXx/homebrew-slick/releases/download/v#{version}/Slick.dmg"
   name "Slick"
