@@ -1,0 +1,238 @@
+{
+  "id": "slick-catalogue-pack",
+  "name": "Slick Catalogue Pack",
+  "author": "Slick",
+  "version": "1.0",
+  "description": "Trending, new and top rated movies and shows, documentaries, and a row for every genre, from public MDBList lists.",
+  "updateURL": "https://raw.githubusercontent.com/xXSalamanderXx/homebrew-slick/main/catalogues/slick-catalogue-pack.json",
+  "catalogs": [
+    {
+      "name": "Trending Movies",
+      "url": "https://mdblist.com/lists/tvgeniekodi/trending-movies"
+    },
+    {
+      "name": "Trending Shows",
+      "url": "https://mdblist.com/lists/tvgeniekodi/trending-tv-shows"
+    },
+    {
+      "name": "IMDb Trending Movies",
+      "url": "https://mdblist.com/lists/traktuser233/imdb-trending-movies"
+    },
+    {
+      "name": "IMDb Trending Shows",
+      "url": "https://mdblist.com/lists/liaml777/imdb-trending-series"
+    },
+    {
+      "name": "Trakt Trending Movies",
+      "url": "https://mdblist.com/lists/snoak/trending-movies"
+    },
+    {
+      "name": "Trakt Trending Shows",
+      "url": "https://mdblist.com/lists/snoak/trakt-s-trending-shows"
+    },
+    {
+      "name": "Latest Movies",
+      "url": "https://mdblist.com/lists/tvgeniekodi/latest-movies"
+    },
+    {
+      "name": "Latest Shows",
+      "url": "https://mdblist.com/lists/tvgeniekodi/latest-shows"
+    },
+    {
+      "name": "Latest Movies",
+      "url": "https://mdblist.com/lists/snoak/latest-movies-digital-release"
+    },
+    {
+      "name": "Latest Shows",
+      "url": "https://mdblist.com/lists/snoak/latest-tv-shows"
+    },
+    {
+      "name": "Documentary Movies",
+      "url": "https://mdblist.com/lists/MaxtronTV/documentary-movies"
+    },
+    {
+      "name": "Documentary Shows",
+      "url": "https://mdblist.com/lists/MaxtronTV/documentary-tv-shows"
+    },
+    {
+      "name": "Latest Documentary Movies",
+      "url": "https://mdblist.com/lists/snoak/latest-documentary-movies"
+    },
+    {
+      "name": "Latest Documentary Shows",
+      "url": "https://mdblist.com/lists/snoak/latest-documentary-tv-shows"
+    },
+    {
+      "name": "New Netflix Documentary Movies",
+      "url": "https://mdblist.com/lists/sinzzzz/new-netflix-documentary-series"
+    },
+    {
+      "name": "New Netflix Documentary Shows",
+      "url": "https://mdblist.com/lists/sinzzzz/new-netflix-documentary-tv-series"
+    },
+    {
+      "name": "Latest Documentaries",
+      "url": "https://mdblist.com/lists/seeeer/latest-documentaries"
+    },
+    {
+      "name": "Latest Documentaries",
+      "url": "https://mdblist.com/lists/judgedreddpirateroberts/latest-documentaries"
+    },
+    {
+      "name": "True Crime Documentaries",
+      "url": "https://mdblist.com/lists/enjoytheshow/true-crime-documentary"
+    },
+    {
+      "name": "True Crime Shows",
+      "url": "https://mdblist.com/lists/zhalianna/true-crime-tv"
+    },
+    {
+      "name": "Best True Crime Documentaries",
+      "url": "https://mdblist.com/lists/an-kah/best-true-crime-documentaries"
+    },
+    {
+      "name": "Latest Documentary Movies",
+      "url": "https://mdblist.com/lists/hdlists/latest-hd-documentary-movies-1980-to-today"
+    },
+    {
+      "name": "Top Rated New Movies",
+      "url": "https://mdblist.com/lists/batakwarrior/top-rated-new-movies"
+    },
+    {
+      "name": "Top Rated New Shows",
+      "url": "https://mdblist.com/lists/batakwarrior/top-rated-new-series"
+    },
+    {
+      "name": "Latest Netflix Movies",
+      "url": "https://mdblist.com/lists/sinzzzz/latest-movies-netflix"
+    },
+    {
+      "name": "Latest Netflix Shows",
+      "url": "https://mdblist.com/lists/sinzzzz/latest-releases-netflix"
+    },
+    {
+      "name": "Trending Reality TV",
+      "url": "https://mdblist.com/lists/sinzzzz/reality-tv"
+    },
+    {
+      "name": "Romance Movies",
+      "url": "https://mdblist.com/lists/MaxtronTV/romance-movies"
+    },
+    {
+      "name": "Romance Shows",
+      "url": "https://mdblist.com/lists/MaxtronTV/romance-tv-shows"
+    },
+    {
+      "name": "Drama Movies",
+      "url": "https://mdblist.com/lists/MaxtronTV/drama-movies"
+    },
+    {
+      "name": "Drama Shows",
+      "url": "https://mdblist.com/lists/MaxtronTV/drama-tv-shows"
+    },
+    {
+      "name": "Science Fiction Movies",
+      "url": "https://mdblist.com/lists/MaxtronTV/science-fiction-movies"
+    },
+    {
+      "name": "Science Fiction Shows",
+      "url": "https://mdblist.com/lists/MaxtronTV/science-fiction-tv-shows"
+    },
+    {
+      "name": "History Movies",
+      "url": "https://mdblist.com/lists/MaxtronTV/history-movies"
+    },
+    {
+      "name": "History Shows",
+      "url": "https://mdblist.com/lists/MaxtronTV/history-tv-shows"
+    },
+    {
+      "name": "Biography Movies",
+      "url": "https://mdblist.com/lists/MaxtronTV/biography-movies"
+    },
+    {
+      "name": "Biography Shows",
+      "url": "https://mdblist.com/lists/MaxtronTV/biography-tv-shows"
+    },
+    {
+      "name": "War Movies",
+      "url": "https://mdblist.com/lists/MaxtronTV/war-movies"
+    },
+    {
+      "name": "War Shows",
+      "url": "https://mdblist.com/lists/MaxtronTV/war-tv-shows"
+    },
+    {
+      "name": "Crime Movies",
+      "url": "https://mdblist.com/lists/MaxtronTV/crime-movies"
+    },
+    {
+      "name": "Crime Shows",
+      "url": "https://mdblist.com/lists/MaxtronTV/crime-tv-shows"
+    },
+    {
+      "name": "Thriller Movies",
+      "url": "https://mdblist.com/lists/MaxtronTV/thriller-movies"
+    },
+    {
+      "name": "Thriller Shows",
+      "url": "https://mdblist.com/lists/MaxtronTV/thriller-tv-shows"
+    },
+    {
+      "name": "Comedy Movies",
+      "url": "https://mdblist.com/lists/MaxtronTV/comedy-movies"
+    },
+    {
+      "name": "Comedy Shows",
+      "url": "https://mdblist.com/lists/MaxtronTV/comedy-tv-shows"
+    },
+    {
+      "name": "Animated Movies",
+      "url": "https://mdblist.com/lists/MaxtronTV/animated-movies"
+    },
+    {
+      "name": "Animated Shows",
+      "url": "https://mdblist.com/lists/MaxtronTV/animated-tv-shows"
+    },
+    {
+      "name": "Fantasy Movies",
+      "url": "https://mdblist.com/lists/MaxtronTV/fantasy-movies"
+    },
+    {
+      "name": "Fantasy Shows",
+      "url": "https://mdblist.com/lists/MaxtronTV/fantasy-tv-shows"
+    },
+    {
+      "name": "Action Adventure Movies",
+      "url": "https://mdblist.com/lists/MaxtronTV/action-adventure-movies"
+    },
+    {
+      "name": "Action Adventure Shows",
+      "url": "https://mdblist.com/lists/MaxtronTV/action-and-adventure"
+    },
+    {
+      "name": "Horror Movies",
+      "url": "https://mdblist.com/lists/MaxtronTV/horror-movies"
+    },
+    {
+      "name": "Horror Shows",
+      "url": "https://mdblist.com/lists/MaxtronTV/horror-tv-shows"
+    },
+    {
+      "name": "Top 10 Movies",
+      "url": "https://mdblist.com/lists/garycrawfordgc/top-movies-of-the-week"
+    },
+    {
+      "name": "Top 10 Shows",
+      "url": "https://mdblist.com/lists/diimaan/daily-top-10-shows"
+    },
+    {
+      "name": "In Cinemas",
+      "url": "https://mdblist.com/lists/sinzzzz/in-cinemas"
+    },
+    {
+      "name": "Movies in Cinemas Now",
+      "url": "https://mdblist.com/lists/mitchelll98/movies-in-cinemas-now"
+    }
+  ]
+}
